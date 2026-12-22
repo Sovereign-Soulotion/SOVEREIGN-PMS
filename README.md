@@ -16,6 +16,6 @@ SOVEREIGN PMS is a hotel management solution designed to simplify daily hotel op
 **Product**
 Developed by Sovereign Solution.
 
-Version: 1.0.0
+Version: 1.0.2
 
 © 2026 Sovereign Solution. All rights reserved.
